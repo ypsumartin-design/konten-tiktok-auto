@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Otorisasi selesai — Konten Tiktok Auto</title>
+<style>body{margin:0;background:#0f1117;color:#eef1f6;font:16px/1.7 system-ui,sans-serif}
+.wrap{max-width:620px;margin:60px auto;padding:0 20px}a{color:#5eead4}
+.box{background:#181b24;border:1px solid #2a2f3a;border-radius:12px;padding:20px;margin:18px 0;word-break:break-all}
+code{font-size:15px;color:#5eead4}</style></head>
+<body><div class="wrap"><h1>Otorisasi TikTok selesai</h1>
+<p>Halaman ini hanya untuk menerima kode dari TikTok. Silakan salin kode di bawah ini dan berikan ke asisten Anda untuk ditukar menjadi access token.</p>
+<div class="box" id="out">Membaca kode dari alamat browser…</div>
+<p class="small"><a href="../index.html">&larr; Kembali ke beranda</a></p>
+<script>
+var p = new URLSearchParams(location.search);
+var c = p.get('code');
+document.getElementById('out').innerHTML = c ? '<code>' + c + '</code>' : 'Kode tidak ditemukan. Periksa alamat browser Anda.';
+</script>
+</div></body></html>
