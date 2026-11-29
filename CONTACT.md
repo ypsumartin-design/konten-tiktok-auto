@@ -2,6 +2,6 @@
 
 Untuk pertanyaan terkait Konten Tiktok Auto, silakan buka issue di repositori proyek ini:
 
-https://github.com/USERNAME/REPO/issues
+https://github.com/ypsumartin-design/konten-tiktok-auto/issues
 
-Alamat ini akan diperbarui setelah repositori GitHub Pages dibuat.
+Situs resmi: https://ypsumartin-design.github.io/konten-tiktok-auto/
