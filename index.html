@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konten Tiktok Auto — Penjadwalan Konten TikTok</title>
+<style>
+:root{--bg:#0f1117;--card:#181b24;--ink:#eef1f6;--mut:#a6aec0;--acc:#5eead4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}header{border-bottom:1px solid #2a2f3a;padding:26px 0}
+.brand{font-size:20px;font-weight:700;letter-spacing:.2px}.brand span{color:var(--acc)}
+nav a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14px}nav a:hover{color:var(--ink)}
+h1{font-size:34px;line-height:1.25;margin:46px 0 12px}h2{font-size:21px;margin-top:40px;color:var(--acc)}
+p{color:var(--mut)}.lead{font-size:18px;color:#d7dce6;max-width:640px}
+.card{background:var(--card);border:1px solid #2a2f3a;border-radius:12px;padding:18px 20px;margin:12px 0}
+.card b{color:var(--ink)}.small{font-size:13px;color:#7f889b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+footer{border-top:1px solid #2a2f3a;margin-top:56px;padding:22px 0 40px;font-size:14px;color:var(--mut)}
+footer a{color:var(--acc);text-decoration:none;margin-right:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">Konten <span>Tiktok Auto</span></div>
+<nav><a href="#tentang">Tentang</a><a href="#cara">Cara kerja</a><a href="privacy.html">Privasi</a><a href="terms.html">Syarat</a></nav></header>
+
+<h1>Penjadwalan konten TikTok yang tetap ada di tangan Anda.</h1>
+<p class="lead">Konten Tiktok Auto membantu kreator menyiapkan caption, hashtag, dan waktu tayang untuk video yang sudah mereka setujui, lalu mengirimkannya ke TikTok lewat Content Posting API resmi.</p>
+
+<h2 id="tentang">Tentang aplikasi</h2>
+<p>Ini adalah utilitas penjadwalan untuk video pendek. Aplikasi membaca video yang sudah disiapkan kreator, menyusun judul dan tagar yang sesuai, lalu menunggu konfirmasi kreator sebelum video dikirim. Tidak ada unggahan otomatis tanpa persetujuan.</p>
+<div class="grid">
+<div class="card"><b>Persetujuan eksplisit</b><br>Setiap video harus disetujui kreator terlebih dahulu sebelum masuk antrean penerbitan.</div>
+<div class="card"><b>Waktu lokal</b><br>Jadwal dihitung dalam WIB (UTC+7) dan disimpan bersama paket konten.</div>
+<div class="card"><b>API resmi</b><br>Penerbitan memakai TikTok Content Posting API dengan izin <code>video.publish</code> dari kreator.</div>
+</div>
+
+<h2 id="cara">Cara kerja</h2>
+<div class="card"><b>1. Siapkan video.</b> Kreator menempatkan video yang sudah disetujui ke folder kerja lokal.</div>
+<div class="card"><b>2. Susun paket.</b> Aplikasi membuat judul, tagar, dan waktu publish berdasarkan jadwal yang sudah diriset.</div>
+<div class="card"><b>3. Konfirmasi.</b> Kreator menyetujui paket sebelum proses lanjut.</div>
+<div class="card"><b>4. Terbit.</b> Pekerja lokal mengirim video ke TikTok tepat pada jadwal, lalu menyimpan hasilnya.</div>
+
+<h2>Data dan privasi</h2>
+<p>Video, pengaturan, dan token akses disimpan di komputer pengguna, bukan di server kami. Kami tidak menjual data, tidak memasang pelacak iklan, dan tidak mengirim konten ke pihak ketiga selain TikTok saat kreator menyetujui publikasi. Baca <a href="privacy.html">Kebijakan Privasi</a> untuk rincian.</p>
+
+<h2>For reviewers</h2>
+<p>This is a scheduling companion for short-form video creators. The creator reviews every package before it is queued, chooses the privacy level returned by TikTok's creator-info endpoint, and authorizes the app with the <code>video.publish</code> scope. Media and tokens stay on the creator's own machine; the app only calls TikTok when publishing an approved item.</p>
+
+<footer>
+<a href="privacy.html">Kebijakan Privasi</a><a href="terms.html">Syarat Penggunaan</a><a href="CONTACT.md">Kontak</a>
+<div class="small">Konten Tiktok Auto &middot; utilitas penjadwalan konten</div>
+</footer>
+</div>
+</body>
+</html>
